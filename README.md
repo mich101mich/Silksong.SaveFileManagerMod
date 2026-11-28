@@ -41,7 +41,39 @@ In order for I18N translations to work, make sure that the `languages` folder is
 are within a subfolder (so for example `Bepinex/plugins/SaveFileManagerMod`) of plugins. Translations won't work if the files are directly inside
 of the plugins folder.
 
+## Guide
+
+This mod adds two new buttons to each save slot:
+
+![Silksong save slot with highlighting on the four buttons under the slot][intro 01 - buttons.png]
+
+The buttons have the following functions (from left to right):
+
+| Button | Function |
+| ------ | -------- |
+| Restore | Vanilla game button to restore an older save point. |
+| Rename | Button added by this mod to give a custom name to the save file. |
+| Archive | Button added by this mod to move the save file to the archive or swap it with an archived save. |
+| Erase | Vanilla game button to erase the save data. |
+
+![Buttons under the save slot with labels][intro 02 - button labels.png]
+
+### Giving a custom name to a save file
+
+| | |
+| :-- | :-- |
+| ![Rename button under the save slot][rename 01 - button selected.png] | ![Rename dialog][rename 02 - dialog open.png] |
+| 1. Select the rename button. <br><br> | 2. Click / confirm. The rename dialog appears. <br><br> |
+| ![Rename dialog with typed name][rename 03 - name typed.png] | ![Save slot with new name][rename 04 - done.png] |
+| 3. Type the desired name. (**Keyboard required!**) <br><br> | 4. Press enter / return / confirm. <br> The new name will now appear on the save slot. <br> |
 
 [More Saves]: https://thunderstore.io/c/hollow-knight-silksong/p/Clazex/MoreSaves/
 [BepInEx]: https://thunderstore.io/c/hollow-knight-silksong/p/silksong_modding/BepInExPack_Silksong/
 [I18N]: https://thunderstore.io/c/hollow-knight-silksong/p/silksong_modding/I18N/
+
+[intro 01 - buttons.png]: https://github.com/mich101mich/Silksong.SaveFileManagerMod/blob/dev/assets/guide/intro%2001%20-%20buttons.png?raw=true
+[intro 02 - button labels.png]: https://github.com/mich101mich/Silksong.SaveFileManagerMod/blob/dev/assets/guide/intro%2002%20-%20button%20labels.png?raw=true
+[rename 01 - button selected.png]: https://github.com/mich101mich/Silksong.SaveFileManagerMod/blob/dev/assets/guide/rename%2001%20-%20button%20selected.png?raw=true
+[rename 02 - dialog open.png]: https://github.com/mich101mich/Silksong.SaveFileManagerMod/blob/dev/assets/guide/rename%2002%20-%20dialog%20open.png?raw=true
+[rename 03 - name typed.png]: https://github.com/mich101mich/Silksong.SaveFileManagerMod/blob/dev/assets/guide/rename%2003%20-%20name%20typed.png?raw=true
+[rename 04 - done.png]: https://github.com/mich101mich/Silksong.SaveFileManagerMod/blob/dev/assets/guide/rename%2004%20-%20done.png?raw=true
