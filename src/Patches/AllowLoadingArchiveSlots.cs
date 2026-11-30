@@ -9,7 +9,6 @@ namespace SaveFileManagerMod;
 public partial class SaveFileManagerPlugin
 {
     [HarmonyPrefix]
-	[HarmonyWrapSafe]
     [HarmonyPatch(typeof(Platform), nameof(Platform.IsSaveSlotIndexValid))]
     public static void Platform_IsSaveSlotIndexValid_Prefix(int slotIndex, ref bool __result, ref bool __runOriginal)
     {
@@ -24,4 +23,16 @@ public partial class SaveFileManagerPlugin
         __runOriginal = false;
     }
 
+    [HarmonyPrefix]
+    [HarmonyPatch(typeof(GameManager), nameof(GameManager.GetSaveStatsForSlot))]
+    public static void GameManager_GetSaveStatsForSlot_Prefix()
+    {
+        // Called whenever the game retrieves save stats for a slot.
+
+        // We don't actually need this call. However, during development we want to be able to hot-reload this plugin
+        // using ScriptEngine. Since the original Platform.IsSaveSlotIndexValid is small, it will be JIT-inlined, meaning
+        // the above patch won't be able to hook it.
+        // Patching this method (the caller) as well forces a re-JIT, at which point the above patch will already be in place
+        // and Harmony will set the NoInlining attribute on Platform.IsSaveSlotIndexValid.
+    }
 }
