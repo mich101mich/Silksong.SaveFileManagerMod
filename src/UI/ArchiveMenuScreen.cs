@@ -264,7 +264,7 @@ public sealed class ArchiveMenuScreen : IDisposable
             transform.anchoredPosition = new Vector2(0f, -(i + 1) * ArchiveMenuEntry.SLOT_TOTAL_HEIGHT);
         }
 
-        float rowCount = m_entries.Count + 1; // +1 for the status label
+        float rowCount = m_entries.Count + 1.5f; // +1 for the status label, +0.5 padding at the bottom to avoid clipping the last entry
         m_content.sizeDelta = new Vector2(ArchiveMenuEntry.SLOT_WIDTH, rowCount * ArchiveMenuEntry.SLOT_TOTAL_HEIGHT);
 
         RebuildNavigation();
