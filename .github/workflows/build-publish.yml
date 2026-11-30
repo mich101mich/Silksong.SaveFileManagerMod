@@ -38,6 +38,15 @@ jobs:
       - name: Check language files
         run: python3 scripts/check_language_files.py
 
+  # Check that all README image URLs are reachable
+  image-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check README image URLs
+        run: python3 scripts/check_readme_images.py
+
   # Build the mod and create artifacts for publishing
   build:
     runs-on: ubuntu-latest
@@ -116,6 +125,7 @@ jobs:
   release-thunderstore:
     needs:
       - localization-check
+      - image-check
       - build
       - get-version
       - secret-check
@@ -153,6 +163,7 @@ jobs:
   release-nexus:
     needs:
       - localization-check
+      - image-check
       - build
       - get-version
       - secret-check
@@ -177,11 +188,10 @@ jobs:
         with:
           api_key: ${{ env.NEXUSMODS_API_KEY }}
           file_id: ${{ vars.NEXUSMODS_FILE_ID }}
-          filename: thunderstore/dist/*.zip
+          filename: thunderstore/dist/mich101mich-SaveFileManagerMod-${{ needs.get-version.outputs.version }}.zip
           version: ${{ needs.get-version.outputs.version }}
           display_name: SaveFileManagerMod ${{ needs.get-version.outputs.version }}
           category: main
-          archive_existing_version: true
           primary_mod_manager_download: true
           allow_mod_manager_download: true
           update_mod_version: true
@@ -190,6 +200,7 @@ jobs:
   release-nuget:
     needs:
       - localization-check
+      - image-check
       - build
       - get-version
       - secret-check
@@ -223,6 +234,7 @@ jobs:
   release-github:
     needs:
       - localization-check
+      - image-check
       - build
       - get-version
       - secret-check
