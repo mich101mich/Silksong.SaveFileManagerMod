@@ -69,20 +69,24 @@ The buttons have the following functions (from left to right):
 
 ### Archiving a save file
 
-1. ![Third button under the save slot (archive) selected][archive 01 - button selected]
-   Select the archive button.
+1. Select / click the archive button.
 
-2. ![Archive dialog for selecting a save to swap with][archive 02 - dialog open]
-   The archive dialog shows up.\
-   Select an empty slot to archive to, or an existing slot to swap with.\
+   ![Third button under the save slot (archive) selected][archive 01 - button selected]
+
+2. The archive dialog shows up.
+
+   ![Archive dialog for selecting a save to swap with][archive 02 - dialog open]
+
+3. Select an empty slot to archive to, or an existing slot to swap with.\
    Click / confirm to complete the action.
 
-3. The save file is now archived.
+
+4. The save file is now archived.
 
    If you have `More Saves` installed, you can scroll to the slot that you archived to:
-   ![Archived save slot][archive 03 - archived slot]
+   ![Archived save slot][archive 05 - new location]
 
-4. If you press the archive button from an empty slot, you can restore a save from the archive.
+5. If you press the archive button from an empty slot, you can restore a save from the archive.
 
 <!-- ==================== Links ==================== -->
 
@@ -100,4 +104,4 @@ The buttons have the following functions (from left to right):
 [rename 04 - done]: https://github.com/mich101mich/Silksong.SaveFileManagerMod/blob/dev/assets/guide/rename%2004%20-%20done.png?raw=true
 [archive 01 - button selected]: https://github.com/mich101mich/Silksong.SaveFileManagerMod/blob/dev/assets/guide/archive%2001%20-%20button%20selected.png?raw=true
 [archive 02 - dialog open]: https://github.com/mich101mich/Silksong.SaveFileManagerMod/blob/dev/assets/guide/archive%2002%20-%20dialog%20open.png?raw=true
-[archive 03 - archived slot]: https://github.com/mich101mich/Silksong.SaveFileManagerMod/blob/dev/assets/guide/archive%2003%20-%20archived%20slot.png?raw=true
+[archive 05 - new location]: https://github.com/mich101mich/Silksong.SaveFileManagerMod/blob/dev/assets/guide/archive%2005%20-%20new%20location.png?raw=true
