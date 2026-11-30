@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 - Fixed controller users getting stuck in the rename editor.
+- Fixed implicit dependency on MoreSaves to load archive slots past slot 4. Fixes #5
 
 ## [0.2.0]
 
