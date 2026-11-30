@@ -83,7 +83,7 @@ The buttons have the following functions (from left to right):
 
 4. The save file is now archived.
 
-   If you have `More Saves` installed, you can scroll to the slot that you archived to:
+   If you have [More Saves] installed, you can scroll to the slot that you archived to:
    ![Archived save slot][archive 05 - new location]
 
 5. If you press the archive button from an empty slot, you can restore a save from the archive.
