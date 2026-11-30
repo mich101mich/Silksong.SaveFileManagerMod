@@ -46,7 +46,7 @@ public partial class SaveFileManagerPlugin
             {
                 var target = __instance.navigation.selectOnUp;
                 // check if the stored button is accessible or if some external factor requires us to reset it
-                if (target == null || !target.interactable)
+                if (target == null || !target.IsActive() || !target.IsInteractable())
                 {
                     SetBackButtonNavigation();
                 }
